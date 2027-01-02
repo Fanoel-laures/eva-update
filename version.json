@@ -1,6 +1,9 @@
 {
   "min": "1.0.0",
-  "latest": "1.0.0",
+  "latest": "1.5.5",
   "url": "https://github.com/Fanoel-laures/eva-update/releases/latest/download/EVA-VPN.apk",
-  "notes": "Version initiale"
+  "notes": "Nouvelle version disponible : installez-la pour continuer.",
+  "revoked": [],
+  "paused": [],
+  "servers": ""
 }
